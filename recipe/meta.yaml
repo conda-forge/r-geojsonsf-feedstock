@@ -3,7 +3,7 @@
 
 package:
   name: r-geojsonsf
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8ca055f6b47d8ab16dc4eccc8663e129a734e580fc39edac830bbd43d76abb99
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
